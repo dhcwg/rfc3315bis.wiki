@@ -1,4 +1,7 @@
-This page is a scratch pad for things that should be fixed in RFC3315bis. Currently things are listed in no    particular order.
+This page is a scratch pad for things that should be fixed in RFC3315bis.
+
+
+Currently things are listed in no    particular order.
 
 1. See draft-ietf-dhc-dhcpv6-stateful-issues
 2. Unify status codes in IA_NA (top level) and IA_PD (within IA_PD response)
