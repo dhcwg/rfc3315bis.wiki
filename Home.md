@@ -9,3 +9,4 @@ Currently things are listed in no particular order.
 3. Clarify requesting nested options (proposal: just use top level ORO)
 4. http://www.ietf.org/mail-archive/web/dhcwg/current/msg13557.html - Ole's comment about prefix delegation
 5. Tomek's comments on stateful-issues draft sent to DHC WG, 2012-04-08, together with Ole's responses.
+6. draft-ietf-dhc-dhcpv6-solmaxrt-update-00 SOLMAXRT option.
