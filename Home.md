@@ -10,3 +10,4 @@ Currently things are listed in no particular order.
 4. http://www.ietf.org/mail-archive/web/dhcwg/current/msg13557.html - Ole's comment about prefix delegation
 5. Tomek's comments on stateful-issues draft sent to DHC WG, 2012-04-08, together with Ole's responses.
 6. draft-ietf-dhc-dhcpv6-solmaxrt-update-00 SOLMAXRT option.
+7. dhc-triggered-reconfigure: This document updates RFC 3315 (DHCPv6) by making explicit the implicit requirement that relay agents not modify the content of encapsulation payloads as they are relayed back toward clients.
