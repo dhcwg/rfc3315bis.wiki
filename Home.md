@@ -11,3 +11,4 @@ Currently things are listed in no particular order.
 5. Tomek's comments on stateful-issues draft sent to DHC WG, 2012-04-08, together with Ole's responses.
 6. draft-ietf-dhc-dhcpv6-solmaxrt-update-00 SOLMAXRT option.
 7. dhc-triggered-reconfigure: This document updates RFC 3315 (DHCPv6) by making explicit the implicit requirement that relay agents not modify the content of encapsulation payloads as they are relayed back toward clients.
+8. Specify minimum DUID size (size 0 is stupid, but is it legal?)
