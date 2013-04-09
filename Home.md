@@ -6,10 +6,11 @@ Currently things are listed in no particular order.
 
 1. See draft-ietf-dhc-dhcpv6-stateful-issues
 2. Unify status codes in IA_NA (top level) and IA_PD (within IA_PD response)
-3. Clarify requesting nested options (proposal: just use top level ORO)
+3. Clarify requesting nested options (proposal: just use top level ORO, draft-mrugalski-dhc-dhcpv6-suboptions-04)
 4. http://www.ietf.org/mail-archive/web/dhcwg/current/msg13557.html - Ole's comment about prefix delegation
 5. Tomek's comments on stateful-issues draft sent to DHC WG, 2012-04-08, together with Ole's responses.
 6. draft-ietf-dhc-dhcpv6-solmaxrt-update-00 SOLMAXRT option.
 7. dhc-triggered-reconfigure: This document updates RFC 3315 (DHCPv6) by making explicit the implicit requirement that relay agents not modify the content of encapsulation payloads as they are relayed back toward clients.
 8. Specify minimum DUID size (size 0 is stupid, but is it legal?)
 9. Montonically increasing used in couple places allow constant functions. (see errata 3474 to RFC3118)
+10. Wording: sub-options => encapsulated option
