@@ -14,3 +14,5 @@ Currently things are listed in no particular order.
 8. Specify minimum DUID size (size 0 is stupid, but is it legal?)
 9. Montonically increasing used in couple places allow constant functions. (see errata 3474 to RFC3118)
 10. Wording: sub-options => encapsulated option
+11. Unify 3315 + 3633 (PD) + 3736 (stateless DHCPv6)
+12. Explain what M (IA, TA, PD) and O (every other option) bits mean.
