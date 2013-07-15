@@ -17,3 +17,4 @@ Currently things are listed in no particular order.
 11. Unify 3315 + 3633 (PD) + 3736 (stateless DHCPv6)
 12. Explain what M (IA, TA, PD) and O (every other option) bits mean.
 13. Rename "DHCP Option Codes" registry to "DHCPv6 Option Codes" (http://www.ietf.org/mail-archive/web/dhcwg/current/msg14499.html)
+14. Unknown message (draft-ietf-dhc-dhcpv6-unknown-msg-01) handling by relays
