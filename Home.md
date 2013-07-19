@@ -18,3 +18,4 @@ Currently things are listed in no particular order.
 12. Explain what M (IA, TA, PD) and O (every other option) bits mean.
 13. Rename "DHCP Option Codes" registry to "DHCPv6 Option Codes" (http://www.ietf.org/mail-archive/web/dhcwg/current/msg14499.html)
 14. Unknown message (draft-ietf-dhc-dhcpv6-unknown-msg-01) handling by relays
+15. size of key id in delayed-auth (21.4.1) is not defined (assumed 4)
