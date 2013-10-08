@@ -19,3 +19,4 @@ Currently things are listed in no particular order.
 13. Rename "DHCP Option Codes" registry to "DHCPv6 Option Codes" (http://www.ietf.org/mail-archive/web/dhcwg/current/msg14499.html)
 14. Unknown message (draft-ietf-dhc-dhcpv6-unknown-msg-01) handling by relays
 15. size of key id in delayed-auth (21.4.1) is not defined (assumed 4)
+16. clarify that status code is optional if status = 0 (success)
