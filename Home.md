@@ -20,3 +20,4 @@ Currently things are listed in no particular order.
 14. Unknown message (draft-ietf-dhc-dhcpv6-unknown-msg-01) handling by relays
 15. size of key id in delayed-auth (21.4.1) is not defined (assumed 4)
 16. clarify that status code is optional if status = 0 (success)
+17. FF05::1:3 seems to be obsolete as RFC3879 deprecated site-local addrs) (need to confirm this)
