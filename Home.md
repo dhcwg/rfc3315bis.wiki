@@ -12,7 +12,7 @@ Currently things are listed in no particular order.
 6. RFC7083: Add a text that SOL_MAX_RT and INF_MAX_RT should be processed by clients even if status code indicates failure.
 7. RFC6977: dhc-triggered-reconfigure: This document updates RFC 3315 (DHCPv6) by making explicit the implicit requirement that relay agents not modify the content of encapsulation payloads as they are relayed back toward clients.
 8. Specify minimum DUID size (size 0 is stupid, but is it legal?) (ticket #39)
-9. Montonically increasing used in couple places allow constant functions. (see errata 3474 to RFC3118)
+9. Montonically increasing used in couple places allow constant functions. (see errata 3474 to RFC3118) (ticket #11)
 10. Wording: sub-options => encapsulated option (ticket #40)
 11. Unify 3315 + 3633 (PD) + 3736 (stateless DHCPv6)
 12. Explain what M (IA, TA, PD) and O (every other option) bits mean. (ticket #41)
